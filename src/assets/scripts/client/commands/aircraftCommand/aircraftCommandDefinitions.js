@@ -272,4 +272,9 @@ export const AIRCRAFT_COMMAND_DEFINITION = {
     ...ZERO_ARG_AIRCRAFT_COMMANDS,
     ...SINGLE_ARG_AIRCRAFT_COMMANDS,
     ...CUSTOM_ARG_AIRCRAFT_COMMANDS
+    ,
+    goAround: {
+        validate: zeroArgumentsValidator,
+        parse: noop
+    }
 };

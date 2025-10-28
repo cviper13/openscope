@@ -1,5 +1,4 @@
 [
-    
     {
         "icao": "ltba",
         "level": "hard",
@@ -12,6 +11,5 @@
         "name": "Istanbul Grand International Airport",
         "premium": false,
         "disabled": false
-    },
-    
+    }
 ]

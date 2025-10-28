@@ -798,6 +798,22 @@ export default class AircraftCommander {
     }
 
     /**
+     * Triggers a go around (missed approach) for the aircraft
+     *
+     * @for AircraftCommander
+     * @method runGoAround
+     * @param aircraft {AircraftModel}
+     * @return {array}   [success of operation, readback]
+     */
+    runGoAround(aircraft, data) {
+        aircraft.cancelLanding();
+        const readback = {
+            log: 'go around initiated',
+            say: 'go around, missed approach'
+        };
+        return [true, readback];
+    }
+    /**
      * This command has been deprecated and this method is used only to display a warning to users
      *
      * @deprecated

@@ -219,6 +219,12 @@ export const AIRCRAFT_COMMAND_MAP = {
         functionName: '',
         isSystemCommand: true
     }
+    ,
+    goAround: {
+        aliases: ['goaround', 'go_around', 'go-around', 'missed', 'missedapproach'],
+        functionName: 'runGoAround',
+        isSystemCommand: false
+    }
 };
 
 /**

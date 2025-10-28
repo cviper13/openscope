@@ -1,0 +1,4 @@
+ignoredBuiltDependencies:
+  - core-js
+  - es5-ext
+  - highlight.js
